@@ -1,0 +1,11 @@
+ticker,company_name,sector,industry,market_cap,beta,trailing_pe,debt_to_equity,total_debt,total_cash
+AAPL,Apple Inc.,Technology,Consumer Electronics,4535749181440,1.065,37.432728,79.548,84710998016,68507000832
+MSFT,Microsoft Corporation,Technology,Software - Infrastructure,3109320130560,1.093,24.944576,30.271,125431996416,78227996672
+TSLA,"Tesla, Inc.",Consumer Cyclical,Auto Manufacturers,1599975981056,1.793,383.7928,18.738,15889999872,44743000064
+JPM,JPMorgan Chase & Co.,Financial Services,Banks - Diversified,820948697088,1.023,14.65933,,1321104965632,1582246002688
+NVDA,NVIDIA Corporation,Technology,Semiconductors,5215507972096,2.244,33.026073,6.555,12814000128,80571998208
+META,"Meta Platforms, Inc.",Communication Services,Internet Content & Information,1549098287104,1.243,22.175146,35.608,86769000448,81180000256
+GOOGL,Alphabet Inc.,Communication Services,Internet Content & Information,4639851282432,1.267,29.23435,20.026,95875997696,126839996416
+AMZN,"Amazon.com, Inc.",Consumer Cyclical,Internet Retail,2864833626112,1.468,31.629454,53.3,235540004864,143088992256
+BAC,Bank of America Corporation,Financial Services,Banks - Diversified,367603384320,1.221,12.853597,,799901024256,851284983808
+GS,"The Goldman Sachs Group, Inc.",Financial Services,Capital Markets,294042730496,1.274,18.215094,678.596,839667023872,1142199943168
